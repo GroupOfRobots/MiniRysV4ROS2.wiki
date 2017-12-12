@@ -1,4 +1,4 @@
-# Virtual device (QEMU)
+# Virtual device (QEMU) setup
 This can be used for pseudo-cross-compilation - it should be faster than real hardware and easier to setup than regular cross-compilation (until ament gets better support for this).
 
 Note: qemu has support for BeagleBoard target but no BeagleBone! So we have to use the generic virt target...
@@ -50,4 +50,4 @@ Based on [this tutorial](https://translatedcode.wordpress.com/2016/11/03/install
     ```
 
 ## Build ROS2
-Follow [our instructions](https://github.com/GroupOfRobots/RysROS2/wiki/ROS2-compilation-for-the-MiniRy%C5%9B-robot).
+Follow [our instructions](ROS2-compilation-robot).
