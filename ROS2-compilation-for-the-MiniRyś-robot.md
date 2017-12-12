@@ -35,11 +35,12 @@ touch src/ros2/ros1_bridge/AMENT_IGNORE
 Differences:
 * disable building/running tests
 * add CPU flags for BeagleBone target
+* don't symlink - it makes the built code uncopyable
 
 Note: if ROS2 compiled using this method 'misbehaves', try compiling it without `--cmake-args` param and using that version.
 
 ```sh
-src/ament/ament_tools/scripts/ament.py build --symlink-install --cmake-args -DCMAKE_CXX_FLAGS='-mcpu=cortex-a8 -mfloat-abi=hard -mfpu=neon -mtune=cortex-a8'
+src/ament/ament_tools/scripts/ament.py build --cmake-args -DCMAKE_CXX_FLAGS='-mcpu=cortex-a8 -mfloat-abi=hard -mfpu=neon -mtune=cortex-a8'
 ```
 
 ## (optional) Pack and compress ROS2 for moving across devices
