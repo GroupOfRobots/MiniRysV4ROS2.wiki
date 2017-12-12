@@ -1,6 +1,22 @@
 # Building ROS2 for the MiniRyś robot
 Based on [official installation instructions](https://github.com/ros2/ros2/wiki/Linux-Development-Setup).
 
+This covers preparing a fresh system (either [virtual in QEMU](Virtual-machine-setup) or on a [BeagleBone Wireless Green](Robot-software-setup)) for building a subset of ROS2 that is needed for running the robot side of MiniRyś software stack.
+
+ROS2 for remote management side will be described separately.
+
+---
+#### Table of contents
+<!-- MarkdownTOC -->
+
+- [Prepare system](#prepare-system)
+- [Get ROS2 sources](#get-ros2-sources)
+	- [\(Optional\) Disable Python packages](#optional-disable-python-packages)
+- [Build ROS2](#build-ros2)
+- [\(optional\) Pack and compress ROS2 for moving across devices](#optional-pack-and-compress-ros2-for-moving-across-devices)
+
+<!-- /MarkdownTOC -->
+
 ## Prepare system
 Differences compared to official instruction:
 * first install `dirmngr`, needed for `apt-key adv`
@@ -30,6 +46,16 @@ touch src/ros2/rviz/AMENT_IGNORE
 touch src/ros2/demos/AMENT_IGNORE
 touch src/ros2/ros1_bridge/AMENT_IGNORE
 ```
+
+### (Optional) Disable Python packages
+Note: not tested!
+
+Note2: with this it's possible some of the dependencies installed in step 1 are not required anymore (but not all - e.g. `vcstool` is required anyway)
+
+_TODO: Test and verify_
+
+We ~can~ _should be able to_ safely disable everything python-related in ROS2, as we're only using C++ on robot's side.
+Follow [cross-compilation guide](https://github.com/ros2/ros2/tree/master/arm_crosscompilation) for that part.
 
 ## Build ROS2
 Differences:
