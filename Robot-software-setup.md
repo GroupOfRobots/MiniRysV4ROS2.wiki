@@ -91,23 +91,11 @@ From this point BBGW is ready to work with our custom cape.
 
 ## Install ROS2
 ### From pre-compiled package
-TODO: install from a custom-build-n-prepared pre-compiled package
+_TODO_
+Not available yet. No official packages for armhf (only aarch64), perhaps we'll provide custom-built package.
 
 ### Build from source
-(building from source as there are no armhf binaries, only arm64 aka aarch)
-
-Warning: these instructions are based on ROS2 Beta 3 installations. They might be slightly different for 1.0 (`Ardent Apalone`) release.
-
-Follow [official installation instructions](https://github.com/ros2/ros2/wiki/Linux-Development-Setup). Those are for Ubuntu 16.04, so some packages have different names and some python ones are not available in apt repos (use `pip3` for those).
-
-Notes:
-* recommended location of ros2 is `~/ros2/` directory
-* `touch ~/ros2/src/ros2/vision_opencv/AMENT_IGNORE` to skip building whole opencv/vision block of packages (unused anyway)
-* for compilation (`ament build`) skip the `--build-tests` flag
-* compilation will take __a lot__ of time anyway, maybe leave overnight
-
-TODO: Write step-by-step instructions adjusted for armhf Debian Stretch (especially package name differences)
-TODO2: Add notes on gcc compilation flags for BBGW (possibly `--cmake-args -D CMAKE_CXX_FLAGS='-mcpu=cortex-a8 -mfloat-abi=hard -mfpu=neon -mtune=cortex-a8' --`)
+Follow [our instructions](https://github.com/GroupOfRobots/RysROS2/wiki/ROS2-compilation-for-the-MiniRy%C5%9B-robot)
 
 ## Build and install RysROS2
 * clone repo: (in homedir) `git clone https://github.com/GroupOfRobots/RysROS2.git rys-ros2`
