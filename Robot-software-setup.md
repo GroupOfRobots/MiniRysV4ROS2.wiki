@@ -1,4 +1,19 @@
-# Setting up the ROS2 software stack for MiniRyś robot on real hardware
+# Robot (BeagleBone Green Wireless) software setup
+The following instructions describe how to prepare a BeagleBone Green Wireless for both hardware and software of MiniRyś robot
+
+---
+#### Table of contents
+<!-- MarkdownTOC -->
+
+- [Prepare the base of operations](#prepare-the-base-of-operations)
+- [Prepare the BBGW](#prepare-the-bbgw)
+- [Install ROS2](#install-ros2)
+    - [From pre-compiled package](#from-pre-compiled-package)
+    - [Build from source](#build-from-source)
+- [Build and install RysROS2](#build-and-install-rysros2)
+
+<!-- /MarkdownTOC -->
+
 ## Prepare the base of operations
 Note: the BeagleBone should NOT be plugged into our custom cape yet.
 
@@ -93,7 +108,7 @@ _TODO_
 Not available yet. No official packages for armhf (only aarch64), perhaps we'll provide custom-built package.
 
 ### Build from source
-Follow [our instructions](https://github.com/GroupOfRobots/RysROS2/wiki/ROS2-compilation-for-the-MiniRy%C5%9B-robot)
+Follow [our instructions](ROS2-compilation-robot).
 
 ## Build and install RysROS2
 * clone repo: (in homedir) `git clone https://github.com/GroupOfRobots/RysROS2.git rys-ros2`
