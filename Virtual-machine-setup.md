@@ -48,3 +48,6 @@ Based on [this tutorial](https://translatedcode.wordpress.com/2016/11/03/install
     ```sh
     qemu-system-arm -M virt -m 1024 -smp 2 -kernel vmlinuz-4.9.0-4-armmp-lpae -initrd initrd.img-4.9.0-4-armmp-lpae -append 'root=/dev/vda1' -drive if=none,file=arm_system.qcow2,format=qcow2,id=sd -device virtio-blk-device,drive=sd -netdev user,id=mynet -device virtio-net-device,netdev=mynet -nographic
     ```
+
+## Build ROS2
+Follow [our instructions](https://github.com/GroupOfRobots/RysROS2/wiki/ROS2-compilation-for-the-MiniRy%C5%9B-robot).
