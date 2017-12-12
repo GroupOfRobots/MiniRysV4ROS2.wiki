@@ -73,7 +73,6 @@ Note: the BeagleBone should NOT be plugged into our custom cape yet.
         * `sudo nano /etc/uEnv.txt` to open uboot config
         * change dtb line to `dtb=am335x-bonegreen-wireless-irys.dtb` (add `-irys` suffix), save and exit
         * `cd` (to return to homedir)
-        * TODO: verify up-to-dateness of DTS
     * setup PRU firmware
         * `sudo mv /lib/firmware/am335x-pru0-fw /lib/firmware/am335x-pru0-fw-backup`
         * `sudo mv /lib/firmware/am335x-pru1-fw /lib/firmware/am335x-pru1-fw-backup`
@@ -84,7 +83,6 @@ Note: the BeagleBone should NOT be plugged into our custom cape yet.
         * `sudo chmod +x /usr/sbin/rys_init.sh`
         * `sudo cp ~/rys-config/scripts/rys_startup.service /etc/systemd/system/multi-user.target.wants/`
         * `sudo systemctl enable rys_startup.service`
-        * TODO: update `rys_init.sh` and `rys_startup.service`
     * reboot: `systemctl reboot -i`
 
 From this point BBGW is ready to work with our custom cape.
