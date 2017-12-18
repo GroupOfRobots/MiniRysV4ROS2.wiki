@@ -38,8 +38,8 @@ Note: the BeagleBone should NOT be plugged into our custom cape yet.
     * `sudo su` to change to root user, confirm with newly set password
     * `passwd` and set up root user's password as `root`
     * `nano /etc/ssh/sshd_config`, uncomment line 32 `#PermitRootLogin` (remove the `#`) and replace the argument with `yes` to enable root login via SSH
-    * `groupadd -f {pruss,gpio,i2c,spi}` to create groups for hardware
-    * `usermod -aG pruss,gpio,i2c,spi debian` to add user debian to those groups
+    * `groupadd -f rpmgs; groupadd -f gpio; groupadd -f i2c; groupadd -f spi` to create groups for hardware
+    * `usermod -aG rpmsg,gpio,i2c,spi debian` to add user debian to those groups
     * TODO: enable shutting down as debian
     * TODO: disable ssh connections before shutdown
     * TODO: `limits.conf`
