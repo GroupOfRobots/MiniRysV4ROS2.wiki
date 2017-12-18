@@ -45,7 +45,7 @@ Note: the BeagleBone should NOT be plugged into our custom cape yet.
     * TODO: `limits.conf`
     * `exit`, `logout` or CTRL-D to logout from root back to debian
 2. Setup network
-    * Based on [this tutorial](https://www.digikey.com/en/maker/blogs/how-to-setup-wifi-on-the-beaglebone-black-wireless/f6452fa17bd24347a59f306355ebfef8)
+    * (Based on [this tutorial](https://www.digikey.com/en/maker/blogs/how-to-setup-wifi-on-the-beaglebone-black-wireless/f6452fa17bd24347a59f306355ebfef8))
     * open connection manager `sudo connmanctl`
     * `enable wifi`
     * `scan wifi`
@@ -96,7 +96,7 @@ Note: the BeagleBone should NOT be plugged into our custom cape yet.
     * setup init script
         * `sudo cp ~/rys-config/scripts/rys_init.sh /usr/sbin/`
         * `sudo chmod +x /usr/sbin/rys_init.sh`
-        * `sudo cp ~/rys-config/scripts/rys_startup.service /etc/systemd/system/multi-user.target.wants/`
+        * `sudo cp ~/rys-config/scripts/rys_startup.service /etc/systemd/system/`
         * `sudo systemctl enable rys_startup.service`
     * reboot: `systemctl reboot -i`
 
